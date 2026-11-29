@@ -36,6 +36,17 @@ These fictional emails illustrate how the workflow uses the requested action, de
 | **Customer service:** A customer reports a repeat billing issue and references an earlier exchange without providing an account or invoice number. | **To Review** | The issue calls for follow-up, and the missing identifiers prevent a clear next step. |
 | **Project coordination:** A partner shares an updated handover checklist for future rollouts. | **Reference** | The checklist has ongoing value for the project team. The email contains no request for action. |
 
+## Worked example — A revised quote with a deadline
+
+**Fictional email · Revised quote for 25 licences**
+
+> Thanks for the quote. Could you update it from 20 to 25 licences, keep the 12-month term, and send the revised quote by Thursday at 2 p.m. CET? Procurement is reviewing the proposal that afternoon.
+
+1. **Arrival.** Gmail receives the email. The workflow checks the message ID against the processing record.
+2. **Interpretation.** The requested action is to revise and send a quote. The scope changes to 25 licences, the 12-month term stays in place, and the response is due Thursday at 2 p.m. CET.
+3. **Gmail routing.** The workflow applies **Action Required** because the email specifies a deliverable and a response deadline. It verifies the label and records the outcome.
+4. **Human follow-up.** The person handling the inbox opens the original thread from **Action Required**, checks how the change affects pricing, and sends the revised quote.
+
 ## Business applications
 
 | Ideal use case | How the workflow supports it |
