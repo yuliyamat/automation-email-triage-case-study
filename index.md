@@ -35,6 +35,10 @@ These fictional emails illustrate how the workflow uses the requested action, de
 | **Procurement:** A supplier proposes moving a delivery to Monday and asks for confirmation by Friday. | **Action Required** | Friday is the response deadline. Monday is the proposed delivery date. |
 | **Customer service:** A customer reports a repeat billing issue and references an earlier exchange without providing an account or invoice number. | **To Review** | The issue calls for follow-up, and the missing identifiers prevent a clear next step. |
 | **Project coordination:** A partner shares an updated handover checklist for future rollouts. | **Reference** | The checklist has ongoing value for the project team. The email contains no request for action. |
+| **B2B tech:** “We’ve received your proposal. Could you send your standard security questionnaire before our vendor review on Tuesday?” | **Action Required** | Identifies the document requested and the vendor review it needs to reach. |
+| **SaaS customer success:** “Our new users accepted their invites, but they still can’t access the workspace.” | **To Review** | Surfaces an onboarding blocker and flags the missing workspace name and affected accounts. |
+| **Medical B2B procurement:** “Please confirm whether the proposed replacement device is compatible with the accessories listed in our purchase order.” | **To Review** | The replacement model number is missing. The supplier or a product specialist needs it to verify compatibility. |
+| **E-commerce:** “Order #4821 is going to the wrong address. Can you change it before dispatch today?” | **Action Required** | Identifies the order and the dispatch cutoff so fulfilment can review the request in time. |
 
 ## Worked example — A revised quote with a deadline
 
