@@ -35,10 +35,6 @@ These fictional emails illustrate how the workflow uses the requested action, de
 | **Procurement:** A supplier proposes moving a delivery to Monday and asks for confirmation by Friday. | **Action Required** | Friday is the response deadline. Monday is the proposed delivery date. |
 | **Customer service:** A customer reports a repeat billing issue and references an earlier exchange without providing an account or invoice number. | **To Review** | The issue calls for follow-up, and the missing identifiers prevent a clear next step. |
 | **Project coordination:** A partner shares an updated handover checklist for future rollouts. | **Reference** | The checklist has ongoing value for the project team. The email contains no request for action. |
-| **B2B tech:** “We’ve received your proposal. Could you send your standard security questionnaire before our vendor review on Tuesday?” | **Action Required** | Identifies the document requested and the vendor review it needs to reach. |
-| **SaaS customer success:** “Our new users accepted their invites, but they still can’t access the workspace.” | **To Review** | Surfaces an onboarding blocker and flags the missing workspace name and affected accounts. |
-| **Medical B2B procurement:** “Please confirm whether the proposed replacement device is compatible with the accessories listed in our purchase order.” | **To Review** | The replacement model number is missing. The supplier or a product specialist needs it to verify compatibility. |
-| **E-commerce:** “Order #4821 is going to the wrong address. Can you change it before dispatch today?” | **Action Required** | Identifies the order and the dispatch cutoff so fulfilment can review the request in time. |
 
 ## Worked example — A revised quote with a deadline
 
@@ -50,6 +46,46 @@ These fictional emails illustrate how the workflow uses the requested action, de
 2. **Interpretation.** The requested action is to revise and send a quote. The scope changes to 25 licences, the 12-month term stays in place, and the response is due Thursday at 2 p.m. CET.
 3. **Gmail routing.** The workflow applies **Action Required** because the email specifies a deliverable and a response deadline. It verifies the label and records the outcome.
 4. **Human follow-up.** The person handling the inbox opens the original thread from **Action Required**, checks how the change affects pricing, and sends the revised quote.
+
+## Worked example — B2B tech vendor review
+
+**Fictional email · Security questionnaire request**
+
+> We’ve received your proposal. Could you send your standard security questionnaire before our vendor review on Tuesday?
+
+1. **Interpretation.** The buyer needs a security questionnaire for an upcoming vendor review. Tuesday is the review date. The message gives no exact submission time.
+2. **Gmail routing.** Apply **Action Required** because the requested document and the review it supports are clear.
+3. **Human follow-up.** Confirm which questionnaire the buyer expects, coordinate with the security contact, and share the approved document before the review.
+
+## Worked example — SaaS customer onboarding blocker
+
+**Fictional email · New users can’t access the workspace**
+
+> Our new users accepted their invites, but they still can’t access the workspace.
+
+1. **Interpretation.** A customer is trying to onboard new users. The message describes an access problem and omits the workspace name and affected accounts.
+2. **Gmail routing.** Apply **To Review** because the blocker needs attention and the affected workspace and accounts still need to be identified.
+3. **Human follow-up.** Check the original thread or account record for the missing details. If needed, ask the customer to confirm them before routing the issue to support.
+
+## Worked example — Medical B2B procurement
+
+**Fictional email · Replacement device compatibility**
+
+> Please confirm whether the proposed replacement device is compatible with the accessories listed in our purchase order.
+
+1. **Interpretation.** The buyer needs a compatibility confirmation before proceeding. The message references the purchase order and omits the replacement model number.
+2. **Gmail routing.** Apply **To Review** because compatibility depends on identifying the exact device and accessories.
+3. **Human follow-up.** Retrieve the purchase order, confirm the model and accessory identifiers, and refer the question to the supplier or product specialist for verification.
+
+## Worked example — E-commerce address correction
+
+**Fictional email · Order #4821 dispatch**
+
+> Order #4821 is going to the wrong address. Can you change it before dispatch today?
+
+1. **Interpretation.** The customer has identified the order and requested an address correction before dispatch. The exact cutoff and corrected address are still unknown.
+2. **Gmail routing.** Apply **Action Required** because dispatch today creates a time-sensitive follow-up and the order number gives fulfilment a starting point.
+3. **Human follow-up.** Check the shipment status, verify the request and corrected address through the store’s usual process, and confirm what can still be changed.
 
 ## Business applications
 
