@@ -53,7 +53,7 @@ These fictional emails illustrate how the workflow uses the requested action, de
 
 > We’ve received your proposal. Could you send your standard security questionnaire before our vendor review on Tuesday?
 
-1. **Interpretation.** The buyer needs a security questionnaire for an upcoming vendor review. Tuesday is the review date. The message gives no exact submission time.
+1. The buyer needs a security questionnaire for an upcoming vendor review. Tuesday is the review date. The message gives no exact submission time.
 2. **Gmail routing.** Apply **Action Required** because the requested document and the review it supports are clear.
 3. **Human follow-up.** Confirm which questionnaire the buyer expects, coordinate with the security contact, and share the approved document before the review.
 
@@ -63,7 +63,7 @@ These fictional emails illustrate how the workflow uses the requested action, de
 
 > Our new users accepted their invites, but they still can’t access the workspace.
 
-1. **Interpretation.** A customer is trying to onboard new users. The message describes an access problem and omits the workspace name and affected accounts.
+1. A customer is trying to onboard new users. The message describes an access problem and omits the workspace name and affected accounts.
 2. **Gmail routing.** Apply **To Review** because the blocker needs attention and the affected workspace and accounts still need to be identified.
 3. **Human follow-up.** Check the original thread or account record for the missing details. If needed, ask the customer to confirm them before routing the issue to support.
 
@@ -73,7 +73,7 @@ These fictional emails illustrate how the workflow uses the requested action, de
 
 > Please confirm whether the proposed replacement device is compatible with the accessories listed in our purchase order.
 
-1. **Interpretation.** The buyer needs a compatibility confirmation before proceeding. The message references the purchase order and omits the replacement model number.
+1. The buyer needs a compatibility confirmation before proceeding. The message references the purchase order and omits the replacement model number.
 2. **Gmail routing.** Apply **To Review** because compatibility depends on identifying the exact device and accessories.
 3. **Human follow-up.** Retrieve the purchase order, confirm the model and accessory identifiers, and refer the question to the supplier or product specialist for verification.
 
@@ -83,7 +83,7 @@ These fictional emails illustrate how the workflow uses the requested action, de
 
 > Order #4821 is going to the wrong address. Can you change it before dispatch today?
 
-1. **Interpretation.** The customer has identified the order and requested an address correction before dispatch. The exact cutoff and corrected address are still unknown.
+1. The customer has identified the order and requested an address correction before dispatch. The exact cutoff and corrected address are still unknown.
 2. **Gmail routing.** Apply **Action Required** because dispatch today creates a time-sensitive follow-up and the order number gives fulfilment a starting point.
 3. **Human follow-up.** Check the shipment status, verify the request and corrected address through the store’s usual process, and confirm what can still be changed.
 
